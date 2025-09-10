@@ -72,21 +72,32 @@ export function ProjectsSection() {
 }
 ,
 
-    {
-      id: "2",
-      title: "Banking Management System",
-      description: "Secure banking application with transaction processing and account management",
-      longDescription:
-        "Enterprise-grade banking system with real-time transaction processing, multi-factor authentication, and comprehensive reporting. Implemented during CIB training program.",
-      image: "/banking-system-dashboard-secure.jpg",
-      technologies: ["ASP.NET Core", "C#", "SQL Server", "Angular", "Azure"],
-      category: "Enterprise",
-      githubUrl: "https://github.com/Afnan-Sayed/banking-system",
-      date: "2023",
-      impact: "Processed 10K+ transactions daily",
-      teamSize: 6,
-      status: "completed",
-    },
+{
+  id: "2",
+  title: "Mini Social Media Platform",
+  description: "Lightweight social networking platform with posts, groups, and real-time notifications",
+  longDescription:
+    "MiniSocial is a lightweight social networking application built with Java EE and deployed on JBoss EAP. It enables users to manage profiles, connect with friends, create and engage with posts, join groups, and receive real-time notifications via JMS. The system ensures role-based security with JWT and a clean modular architecture for scalability and maintainability.",
+  image: "/minisocial-dashboard.png",
+  technologies: [
+    "Java EE",
+    "JBoss EAP 8",
+    "EJB",
+    "JPA",
+    "JTA",
+    "JAX-RS",
+    "JWT",
+    "JMS",
+    "MySQL",
+    "Maven"
+  ],
+  category: "Backend",
+  githubUrl: "https://github.com/Afnan-Sayed/Mini-Social",
+  date: "2025, May",
+  impact: "Facilitated seamless social interactions with secure authentication and real-time notifications",
+  teamSize: 4,
+  status: "completed",
+},
     {
       id: "3",
       title: "Cloud Infrastructure Automation",
