@@ -3,15 +3,22 @@
 import { useEffect, useState, useRef } from "react"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Brain, Heart, Target, Users, Lightbulb, Award, Calendar, MapPin, GraduationCap, Briefcase } from "lucide-react"
+import {
+  Brain,
+  Heart,
+  Target,
+  Users,
+  Lightbulb,
+  Award,
+  Calendar,
+  MapPin,
+  GraduationCap,
+  Briefcase,
+} from "lucide-react"
 
 export function AboutSection() {
   const [isVisible, setIsVisible] = useState(false)
-  const [typewriterText, setTypewriterText] = useState("")
   const sectionRef = useRef<HTMLElement>(null)
-
-  const fullText =
-    "Through my training at DEPI, I've built a robust foundation in backend and frontend development using C#, .NET, and ASP.NET, complemented by self-taught Java and Spring Boot applied to impactful projects. My training at NTI as an AWS Cloud Architect Trainee has deepened my expertise in designing scalable, cloud-native solutions and AWS infrastructure."
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -30,49 +37,37 @@ export function AboutSection() {
     return () => observer.disconnect()
   }, [])
 
-  useEffect(() => {
-    if (isVisible) {
-      let index = 0
-      const timer = setInterval(() => {
-        if (index <= fullText.length) {
-          setTypewriterText(fullText.slice(0, index))
-          index++
-        } else {
-          clearInterval(timer)
-        }
-      }, 50)
-
-      return () => clearInterval(timer)
-    }
-  }, [isVisible])
-
   const timeline = [
     {
       year: "2025 (June–Present)",
       title: "Trainee at DEPI",
       company: "Full-Stack .NET Web Development",
-      description: "Building robust foundation in backend and frontend development using C#, .NET, and ASP.NET.",
+      description:
+        "Building robust foundation in backend and frontend development using C#, .NET, and ASP.NET.",
       icon: <GraduationCap className="h-5 w-5" />,
     },
     {
       year: "2025 (July–August)",
       title: "AWS Cloud Architect Trainee",
       company: "NTI",
-      description: "Deepened expertise in designing scalable, cloud-native solutions and AWS infrastructure.",
+      description:
+        "Deepened expertise in designing scalable, cloud-native solutions and AWS infrastructure.",
       icon: <Award className="h-5 w-5" />,
     },
     {
       year: "2025 (July–August)",
       title: "Trainee",
       company: "CIB",
-      description: "Gained experience in enterprise-level banking solutions and financial software development.",
+      description:
+        "Gained experience in enterprise-level banking solutions and financial software development.",
       icon: <Briefcase className="h-5 w-5" />,
     },
     {
       year: "2022–Present (Expected Graduation 2026)",
       title: "Senior Software Engineering Student",
       company: "Cairo University",
-      description: "Pursuing advanced studies in software engineering with focus on system design and architecture.",
+      description:
+        "Pursuing advanced studies in software engineering with focus on system design and architecture.",
       icon: <GraduationCap className="h-5 w-5" />,
     },
   ]
@@ -81,17 +76,20 @@ export function AboutSection() {
     {
       icon: <Brain className="h-8 w-8 text-secondary" />,
       title: "Innovative Problem-Solver",
-      description: "I approach challenges with creative thinking and systematic analysis to deliver optimal solutions.",
+      description:
+        "I approach challenges with creative thinking and systematic analysis to deliver optimal solutions.",
     },
     {
       icon: <Users className="h-8 w-8 text-secondary" />,
       title: "Collaborative Leader",
-      description: "I blend technical expertise with emotional intelligence to build meaningful team connections.",
+      description:
+        "I blend technical expertise with emotional intelligence to build meaningful team connections.",
     },
     {
       icon: <Target className="h-8 w-8 text-secondary" />,
       title: "Impact-Driven Developer",
-      description: "I focus on creating solutions that are not only technically solid but also make a real difference.",
+      description:
+        "I focus on creating solutions that are not only technically solid but also make a real difference.",
     },
     {
       icon: <Lightbulb className="h-8 w-8 text-secondary" />,
@@ -120,14 +118,6 @@ export function AboutSection() {
           >
             About Me
           </h2>
-          <div
-            className={`text-xl md:text-2xl text-gray-800 dark:text-gray-200 font-semibold min-h-[2rem] transition-all duration-1000 delay-300 ${
-              isVisible ? "opacity-100" : "opacity-0"
-            }`}
-          >
-            {typewriterText}
-            <span className="animate-pulse text-cyan-500">|</span>
-          </div>
         </div>
 
         {/* Personal Introduction */}
@@ -144,15 +134,17 @@ export function AboutSection() {
                     My Journey
                   </h3>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    Through my training at DEPI, I've built a robust foundation in backend and frontend development
-                    using C#, .NET, and ASP.NET, complemented by self-taught Java and Spring Boot applied to impactful
-                    projects. My training at NTI as an AWS Cloud Architect Trainee has deepened my expertise in
-                    designing scalable, cloud-native solutions and AWS infrastructure.
+                    Through my training at DEPI, I've built a robust foundation in backend and frontend
+                    development using C#, .NET, and ASP.NET, complemented by self-taught Java and Spring
+                    Boot applied to impactful projects. My training at NTI as an AWS Cloud Architect
+                    Trainee has deepened my expertise in designing scalable, cloud-native solutions and
+                    AWS infrastructure.
                   </p>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    I'm continuously learning and experimenting with new technologies, applying AI to enhance
-                    development processes. What differentiates me is my ability to blend technical skills with emotional
-                    intelligence, creating meaningful connections and lasting results while working in a team.
+                    I'm continuously learning and experimenting with new technologies, applying AI to
+                    enhance development processes. What differentiates me is my ability to blend technical
+                    skills with emotional intelligence, creating meaningful connections and lasting results
+                    while working in a team.
                   </p>
                   <div className="flex items-center space-x-4 text-muted-foreground">
                     <MapPin className="h-5 w-5" />
