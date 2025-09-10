@@ -48,20 +48,30 @@ export function ProjectsSection() {
   const projects: Project[] = [
     {
       id: "1",
-      title: "E-Commerce Platform",
-      description: "Full-stack e-commerce solution with Spring Boot backend and React frontend",
+      title: "Car Care Services",
+      description: "Backend platform for on-demand mobile car care services with Spring Boot",
       longDescription:
-        "A comprehensive e-commerce platform featuring user authentication, product catalog, shopping cart, payment integration, and admin dashboard. Built with microservices architecture for scalability.",
-      image: "/modern-ecommerce-dashboard.png",
-      technologies: ["Java", "Spring Boot", "React", "PostgreSQL", "Docker", "AWS"],
-      category: "Full-Stack",
-      githubUrl: "https://github.com/Afnan-Sayed/ecommerce-platform",
-      liveUrl: "https://ecommerce-demo.example.com",
-      date: "2024",
-      impact: "Increased sales conversion by 35%",
-      teamSize: 4,
+        "A backend system for managing on-demand car care solutions such as car wash, tire replacement, towing, and battery services. It supports three roles: customers (manage cars, request and track services), providers (accept requests, update status, manage services), and admins (manage users, providers, services, bookings, and settings). The platform leverages a modular Spring Boot architecture with JWT-based security and MySQL persistence.",
+      image: "/Car Care Service.jpg",
+      technologies: [
+        "Java 21",
+        "Spring Boot",
+        "Spring Security (JWT)",
+        "JPA",
+        "MySQL",
+        "Maven",
+        "REST APIs",
+        "Lombok"
+      ],
+      category: "Backend",
+      githubUrl: "https://github.com/Afnan-Sayed/Car-Care-Services",
+      date: "2025, August",
+      impact: "Enabled a scalable and secure platform for connecting customers with verified car service providers",
+      teamSize: 5,
       status: "completed",
-    },
+}
+,
+
     {
       id: "2",
       title: "Banking Management System",

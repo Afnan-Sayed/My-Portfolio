@@ -83,14 +83,14 @@ export function ContactSection() {
     {
       icon: <Mail className="h-6 w-6" />,
       label: "Email",
-      value: "afnan.sayed@example.com",
-      href: "mailto:afnan.sayed@example.com",
+      value: "afnansayed50@gmail.com",
+      href: "mailto:afnansayed50@gmail.com",
     },
     {
       icon: <Phone className="h-6 w-6" />,
       label: "Phone",
-      value: "+20 123 456 7890",
-      href: "tel:+201234567890",
+      value: "+20 1066449404",
+      href: "tel:+201066449404",
     },
     {
       icon: <MapPin className="h-6 w-6" />,
