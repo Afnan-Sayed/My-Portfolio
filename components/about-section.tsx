@@ -63,6 +63,15 @@ export function AboutSection() {
       icon: <Briefcase className="h-5 w-5" />,
     },
     {
+      year: "2024 (July–Oct)",
+      title: "System Analyst Trainee",
+      company: "HTS-Group",
+      description:
+        "Analyzed business requirements, designed ERD/DFD workflows, and improved documentation efficiency.",
+      icon: <Briefcase className="h-5 w-5" />,
+    },
+    
+    {
       year: "2022–Present (Expected Graduation 2026)",
       title: "Senior Software Engineering Student",
       company: "Cairo University",
