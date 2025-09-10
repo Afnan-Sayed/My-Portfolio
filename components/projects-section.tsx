@@ -161,10 +161,7 @@ export function ProjectsSection() {
     },
   ]
 
-  const categories = ["All", "Full-Stack", "Enterprise", "DevOps", "Web App", "AI/ML", "Mobile"]
-
-  const filteredProjects = activeFilter === "All" ? projects : projects.filter((p) => p.category === activeFilter)
-
+  const filteredProjects = projects
   const getStatusColor = (status: Project["status"]) => {
     switch (status) {
       case "completed":
@@ -224,34 +221,6 @@ export function ProjectsSection() {
           </Button>
         </div>
 
-        {/* Category Filters */}
-        <div
-          className={`flex flex-wrap justify-center gap-3 mb-12 transition-all duration-1000 delay-700 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
-          <div className="flex items-center space-x-2 text-muted-foreground mb-2">
-            <Filter className="h-4 w-4" />
-            <span className="text-sm font-medium">Filter by category:</span>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {categories.map((category) => (
-              <Button
-                key={category}
-                variant={activeFilter === category ? "default" : "outline"}
-                size="sm"
-                onClick={() => setActiveFilter(category)}
-                className={`transition-all duration-300 ${
-                  activeFilter === category
-                    ? "bg-secondary text-secondary-foreground shadow-lg"
-                    : "hover:bg-secondary/10 hover:border-secondary"
-                }`}
-              >
-                {category}
-              </Button>
-            ))}
-          </div>
-        </div>
 
         {/* Projects Grid */}
         <div
