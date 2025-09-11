@@ -102,12 +102,12 @@ export function AboutSection() {
       description:
         "I focus on creating solutions that are not only technically solid but also make a real difference.",
     },
-    {
-      icon: <Lightbulb className="h-8 w-8 text-secondary" />,
-      title: "Continuous Learner",
-      description:
-        "I'm constantly experimenting with new technologies."
-  ]
+          {
+        title: "Continuous Learner",
+        description: "I'm constantly experimenting with new technologies.",
+      },
+    ]
+
 
   const funFacts = [
     { label: "Avid reader of tech blogs to stay ahead of industry trends", value: "Daily" },
