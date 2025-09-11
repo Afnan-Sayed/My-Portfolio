@@ -143,17 +143,12 @@ export function AboutSection() {
                     My Journey
                   </h3>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    Through my training at DEPI, I've built a robust foundation in backend and frontend
-                    development using C#, .NET, and ASP.NET, complemented by self-taught Java and Spring
-                    Boot applied to impactful projects. My training at NTI as an AWS Cloud Architect
-                    Trainee has deepened my expertise in designing scalable, cloud-native solutions and
-                    AWS infrastructure.
+                    I began my path with a deep curiosity for how technology works - from childhood games to how systems are created, which led me to discover my true calling in **Software Architecture**.  
+                    As a dedicated learner, I’ve built expertise in **Java, Spring Boot, C#, .NET, ASP.NET**, and **AWS cloud solutions**. My training and projects shaped my ability to design scalable systems and impactful applications.  
                   </p>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    I'm continuously learning and experimenting with new technologies, applying AI to
-                    enhance development processes. What differentiates me is my ability to blend technical
-                    skills with emotional intelligence, creating meaningful connections and lasting results
-                    while working in a team.
+                    Beyond coding, I bring **adaptability, leadership, and mentorship** skills. I’ve led academic initiatives, taught peers, and fostered collaboration in teams. 
+                    Guided by resilience and continuous growth, I aim to contribute to a forward-thinking company by building innovative, impactful software solutions.
                   </p>
                   <div className="flex items-center space-x-4 text-muted-foreground">
                     <MapPin className="h-5 w-5" />
