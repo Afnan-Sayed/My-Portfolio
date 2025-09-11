@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Github, Linkedin, Mail } from "lucide-react"
+import { Github, Linkedin, Mail, GraduationCap, Star, Briefcase } from "lucide-react"
 
 export function HeroSection() {
   const [isVisible, setIsVisible] = useState(false)
@@ -33,7 +33,7 @@ export function HeroSection() {
                 <div className="absolute inset-0 bg-gradient-to-r from-secondary to-accent rounded-full animate-spin-slow"></div>
                 <div className="absolute inset-1 bg-background rounded-full flex items-center justify-center">
                   <img
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/linkedin.jpg-gIjmG0gpWnIBIJrxccYjkV6fsjxKCS.jpeg"
+                    src="/public/profile.jpg"
                     alt="Afnan Sayed - Professional Headshot"
                     className="w-full h-full rounded-full object-cover"
                   />
@@ -51,10 +51,11 @@ export function HeroSection() {
 
               <div className="space-y-4">
                 <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
-                  Junior Backend Systems Engineer
+                  Full-Stack .NET Developer & AWS Cloud Architect Trainee
                 </p>
                 <p className="text-lg md:text-xl text-foreground max-w-3xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
-                  I craft scalable, user-centric web solutions using C#, .NET, Java, Spring Boot, blending technical expertise with a passion for innovation.
+                  I craft scalable, user-centric web solutions using C#, .NET, Java, Spring Boot, and AWS cloud
+                  technologies, blending technical expertise with a passion for innovation.
                 </p>
               </div>
 
@@ -89,9 +90,41 @@ export function HeroSection() {
               </Button>
             </div>
 
+            <div
+              className={`flex flex-col sm:flex-row gap-4 justify-center items-center transition-all duration-1000 delay-600 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+            >
+              <Button
+                size="sm"
+                variant="ghost"
+                className="flex items-center gap-2 text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
+                onClick={() => document.getElementById("education")?.scrollIntoView({ behavior: "smooth" })}
+              >
+                <GraduationCap className="h-4 w-4" />
+                Education
+              </Button>
+              <Button
+                size="sm"
+                variant="ghost"
+                className="flex items-center gap-2 text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
+                onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
+              >
+                <Briefcase className="h-4 w-4" />
+                Services
+              </Button>
+              <Button
+                size="sm"
+                variant="ghost"
+                className="flex items-center gap-2 text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
+                onClick={() => document.getElementById("recommendations")?.scrollIntoView({ behavior: "smooth" })}
+              >
+                <Star className="h-4 w-4" />
+                Recommendations
+              </Button>
+            </div>
+
             {/* Social Links */}
             <div
-              className={`flex justify-center space-x-6 transition-all duration-1000 delay-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+              className={`flex justify-center space-x-6 transition-all duration-1000 delay-700 ${isVisible ? "opacity-100" : "opacity-0"}`}
             >
               <a
                 href="https://github.com/Afnan-Sayed"
