@@ -70,6 +70,15 @@ export function AboutSection() {
         "Analyzed business requirements, designed ERD/DFD workflows, and improved documentation efficiency.",
       icon: <Briefcase className="h-5 w-5" />,
     },
+
+  {
+  year: "2023 (Jul–Sep)",
+  title: "Huawei HCIA-AI Trainee",
+  company: "Huawei ICT Academy - Cairo University",
+  description:
+    "Completed Huawei HCIA-AI training covering machine learning and deep learning fundamentals.",
+  icon: <Brain className="h-5 w-5" />,
+},
     
 
   ]
@@ -97,15 +106,14 @@ export function AboutSection() {
       icon: <Lightbulb className="h-8 w-8 text-secondary" />,
       title: "Continuous Learner",
       description:
-        "I'm constantly experimenting with new technologies and applying AI to enhance development processes.",
-    },
+        "I'm constantly experimenting with new technologies."
   ]
 
   const funFacts = [
     { label: "Avid reader of tech blogs to stay ahead of industry trends", value: "Daily" },
-    { label: "Completed projects, both independently and with teams", value: "20+" },
+    { label: "Completed projects, both independently and with teams", value: "25+" },
     { label: "Technologies Mastered", value: "15+" },
-    { label: "GitHub Commits This Year", value: "500+" },
+    { label: "GitHub Contributions This Year", value: "250+" },
   ]
 
   return (
@@ -136,7 +144,7 @@ export function AboutSection() {
                     My Journey
                   </h3>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    I began my path with a deep curiosity for how technology works - from childhood games to how systems are created, which led me to discover my true calling in **Software Architecture**.  
+                    I began my path with a deep curiosity for how technology works - from childhood games to how systems are created, which led me to discover my true calling in Software Architecture.  
                     As a dedicated learner, I’ve built expertise in Java, Spring Boot, C#, .NET, ASP.NET, and AWS cloud solutions. My training and projects shaped my ability to design scalable systems and impactful applications.  
                   </p>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">

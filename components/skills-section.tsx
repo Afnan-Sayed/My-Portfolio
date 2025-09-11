@@ -363,7 +363,7 @@ export function SkillsSection() {
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 <div className="space-y-2">
-                  <div className="text-3xl font-bold text-secondary">25+</div>
+                  <div className="text-3xl font-bold text-secondary">15+</div>
                   <div className="text-sm text-gray-600 dark:text-gray-400">Technologies</div>
                 </div>
                 <div className="space-y-2">
@@ -371,11 +371,11 @@ export function SkillsSection() {
                   <div className="text-sm text-gray-600 dark:text-gray-400">Years Experience</div>
                 </div>
                 <div className="space-y-2">
-                  <div className="text-3xl font-bold text-primary">20+</div>
+                  <div className="text-3xl font-bold text-primary">25+</div>
                   <div className="text-sm text-gray-600 dark:text-gray-400">Projects</div>
                 </div>
                 <div className="space-y-2">
-                  <div className="text-3xl font-bold text-secondary">5+</div>
+                  <div className="text-3xl font-bold text-secondary">10+</div>
                   <div className="text-sm text-gray-600 dark:text-gray-400">Certifications</div>
                 </div>
               </div>

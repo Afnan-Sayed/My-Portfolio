@@ -146,7 +146,7 @@ export function ProjectsSection() {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
             }`}
           >
-            A showcase of my recent work, from enterprise applications to innovative AI solutions. Each project
+            A showcase of my recent work, from small applications to enterprise ones. Each project
             represents a unique challenge and learning opportunity.
           </p>
         </div>
@@ -311,8 +311,8 @@ export function ProjectsSection() {
                 Project Impact & Achievements
               </h3>
               <p className="text-lg text-foreground mb-8 max-w-3xl mx-auto font-[family-name:var(--font-dm-sans)]">
-                Each project represents a commitment to excellence, innovation, and real-world impact. From enterprise
-                solutions to cutting-edge AI applications, I focus on delivering value through technology.
+                Each project represents a commitment to excellence, innovation, and real-world impact. From small applications to enterprise
+                solutions, I focus on delivering value through technology.
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 <div className="space-y-2">
@@ -326,10 +326,6 @@ export function ProjectsSection() {
                 <div className="space-y-2">
                   <div className="text-3xl font-bold text-primary">50K+</div>
                   <div className="text-sm text-muted-foreground">Lines of Code</div>
-                </div>
-                <div className="space-y-2">
-                  <div className="text-3xl font-bold text-secondary">100%</div>
-                  <div className="text-sm text-muted-foreground">Client Satisfaction</div>
                 </div>
               </div>
             </CardContent>
