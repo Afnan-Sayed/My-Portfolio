@@ -6,38 +6,38 @@
 :root {
   /* Updated color tokens for much better contrast in light mode */
   --background: oklch(1 0 0); /* White background */
-  --foreground: oklch(0.1 0.05 240); /* Much darker blue text for excellent contrast */
+  --foreground: oklch(0.15 0.02 240); /* Much darker text for excellent contrast */
   --card: oklch(0.98 0.01 240); /* Very light gray card background */
-  --card-foreground: oklch(0.1 0.05 240); /* Much darker blue card text */
+  --card-foreground: oklch(0.15 0.02 240); /* Much darker card text */
   --popover: oklch(1 0 0); /* White popover */
-  --popover-foreground: oklch(0.1 0.05 240); /* Much darker blue popover text */
-  --primary: oklch(0.1 0.05 240); /* Much darker blue primary */
+  --popover-foreground: oklch(0.15 0.02 240); /* Much darker popover text */
+  --primary: oklch(0.2 0.05 240); /* Much darker primary for better contrast */
   --primary-foreground: oklch(1 0 0); /* White text on primary */
-  --secondary: oklch(0.4 0.15 195); /* Much darker electric teal for excellent contrast */
+  --secondary: oklch(0.25 0.15 195); /* Much darker electric teal for excellent contrast */
   --secondary-foreground: oklch(1 0 0); /* White text on secondary */
   --muted: oklch(0.96 0.01 240); /* Light gray muted */
-  --muted-foreground: oklch(0.25 0.02 240); /* Much darker gray muted text for excellent readability */
-  --accent: oklch(0.5 0.15 85); /* Much darker warm gold accent for better contrast */
+  --muted-foreground: oklch(0.4 0.02 240); /* Much darker muted text for excellent readability */
+  --accent: oklch(0.3 0.15 85); /* Much darker warm gold accent for better contrast */
   --accent-foreground: oklch(1 0 0); /* White text on accent */
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
   --border: oklch(0.9 0.01 240); /* Light border */
   --input: oklch(1 0 0); /* White input */
-  --ring: oklch(0.4 0.15 195); /* Much darker electric teal focus ring */
-  --chart-1: oklch(0.1 0.05 240); /* Much darker blue chart */
-  --chart-2: oklch(0.4 0.15 195); /* Much darker electric teal chart */
-  --chart-3: oklch(0.5 0.15 85); /* Much darker warm gold chart */
+  --ring: oklch(0.25 0.15 195); /* Much darker electric teal focus ring */
+  --chart-1: oklch(0.2 0.05 240); /* Much darker blue chart */
+  --chart-2: oklch(0.25 0.15 195); /* Much darker electric teal chart */
+  --chart-3: oklch(0.3 0.15 85); /* Much darker warm gold chart */
   --chart-4: oklch(0.96 0.01 240); /* Light gray chart */
-  --chart-5: oklch(0.25 0.02 240); /* Much darker gray chart */
+  --chart-5: oklch(0.4 0.02 240); /* Much darker gray chart */
   --radius: 0.625rem;
   --sidebar: oklch(0.96 0.01 240); /* Light gray sidebar */
-  --sidebar-foreground: oklch(0.1 0.05 240); /* Much darker blue sidebar text */
-  --sidebar-primary: oklch(0.4 0.15 195); /* Much darker electric teal sidebar primary */
+  --sidebar-foreground: oklch(0.15 0.02 240); /* Much darker sidebar text */
+  --sidebar-primary: oklch(0.25 0.15 195); /* Much darker electric teal sidebar primary */
   --sidebar-primary-foreground: oklch(1 0 0); /* White sidebar primary text */
-  --sidebar-accent: oklch(0.5 0.15 85); /* Much darker warm gold sidebar accent */
+  --sidebar-accent: oklch(0.3 0.15 85); /* Much darker warm gold sidebar accent */
   --sidebar-accent-foreground: oklch(1 0 0); /* White sidebar accent text */
   --sidebar-border: oklch(0.9 0.01 240); /* Light sidebar border */
-  --sidebar-ring: oklch(0.4 0.15 195); /* Much darker electric teal sidebar ring */
+  --sidebar-ring: oklch(0.25 0.15 195); /* Much darker electric teal sidebar ring */
 }
 
 .dark {
