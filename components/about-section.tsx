@@ -71,14 +71,7 @@ export function AboutSection() {
       icon: <Briefcase className="h-5 w-5" />,
     },
     
-    {
-      year: "2022–Present (Expected Graduation 2026)",
-      title: "Senior Software Engineering Student",
-      company: "Cairo University",
-      description:
-        "Pursuing advanced studies in software engineering with focus on system design and architecture.",
-      icon: <GraduationCap className="h-5 w-5" />,
-    },
+
   ]
 
   const uniquePoints = [
@@ -144,10 +137,10 @@ export function AboutSection() {
                   </h3>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
                     I began my path with a deep curiosity for how technology works - from childhood games to how systems are created, which led me to discover my true calling in **Software Architecture**.  
-                    As a dedicated learner, I’ve built expertise in **Java, Spring Boot, C#, .NET, ASP.NET**, and **AWS cloud solutions**. My training and projects shaped my ability to design scalable systems and impactful applications.  
+                    As a dedicated learner, I’ve built expertise in Java, Spring Boot, C#, .NET, ASP.NET, and AWS cloud solutions. My training and projects shaped my ability to design scalable systems and impactful applications.  
                   </p>
                   <p className="text-lg text-foreground leading-relaxed font-[family-name:var(--font-dm-sans)]">
-                    Beyond coding, I bring **adaptability, leadership, and mentorship** skills. I’ve led academic initiatives, taught peers, and fostered collaboration in teams. 
+                    Beyond coding, I bring adaptability, leadership, and mentorship skills. I’ve led academic initiatives, taught peers, and fostered collaboration in teams. 
                     Guided by resilience and continuous growth, I aim to contribute to a forward-thinking company by building innovative, impactful software solutions.
                   </p>
                   <div className="flex items-center space-x-4 text-muted-foreground">
@@ -181,7 +174,7 @@ export function AboutSection() {
           }`}
         >
           <h3 className="text-3xl font-bold text-primary mb-12 text-center font-[family-name:var(--font-space-grotesk)]">
-            Career Timeline
+            Work Experience
           </h3>
           <div className="relative">
             {/* Timeline Line */}
