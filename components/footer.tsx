@@ -16,7 +16,7 @@ export function Footer() {
           <div className="space-y-4">
             <h3 className="text-2xl font-bold font-[family-name:var(--font-space-grotesk)]">Afnan Sayed</h3>
             <p className="text-primary-foreground/80 leading-relaxed">
-              Java Spring Boot Developer passionate about creating innovative solutions and building meaningful
+              Backend Developer passionate about creating innovative solutions and building meaningful
               connections through technology.
             </p>
           </div>
@@ -80,7 +80,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-primary-foreground/20 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-primary-foreground/60 text-sm mb-4 md:mb-0">
-            © 2024 Afnan Sayed. Made with <Heart className="inline h-4 w-4 text-red-400" /> using Next.js & Tailwind CSS
+            © 2025 Afnan Sayed. Made with <Heart className="inline h-4 w-4 text-red-400" /> using Next.js & Tailwind CSS
           </p>
           <Button
             variant="ghost"
