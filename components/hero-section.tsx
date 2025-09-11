@@ -45,22 +45,22 @@ export function HeroSection() {
             <div
               className={`space-y-6 transition-all duration-1000 delay-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
             >
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white font-[family-name:var(--font-space-grotesk)]">
-                Hi, I'm <span className="text-cyan-400 animate-pulse">Afnan Sayed</span>
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground font-[family-name:var(--font-space-grotesk)]">
+                Hi, I'm <span className="text-secondary animate-pulse">Afnan Sayed</span>
               </h1>
 
               <div className="space-y-4">
-                <p className="text-xl md:text-2xl text-gray-200 max-w-4xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
+                <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
                   Full-Stack .NET Developer & AWS Cloud Architect Trainee
                 </p>
-                <p className="text-lg md:text-xl text-white max-w-3xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
+                <p className="text-lg md:text-xl text-foreground max-w-3xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
                   I craft scalable, user-centric web solutions using C#, .NET, Java, Spring Boot, and AWS cloud
                   technologies, blending technical expertise with a passion for innovation.
                 </p>
               </div>
 
               {/* LinkedIn Integration Placeholder */}
-              <div className="flex items-center justify-center space-x-2 text-gray-300">
+              <div className="flex items-center justify-center space-x-2 text-muted-foreground">
                 <Linkedin className="h-5 w-5" />
                 <span className="text-sm">
                   Connect with me:
