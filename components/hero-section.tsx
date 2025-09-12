@@ -45,7 +45,7 @@ export function HeroSection() {
 
               <div className="space-y-4">
                 <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
-                  Full-Stack .NET Developer & AWS Cloud Architect Trainee
+                  Backend Engineer 
                 </p>
                 <p className="text-lg md:text-xl text-foreground max-w-3xl mx-auto font-[family-name:var(--font-dm-sans)] leading-relaxed">
                   I craft scalable, user-centric web solutions using C#, .NET, Java, Spring Boot, and AWS cloud
