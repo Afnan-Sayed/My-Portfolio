@@ -17,7 +17,7 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Afnan Sayed - Java Spring Boot Developer | Full-Stack Engineer | Portfolio",
+  title: "Afnan Sayed's Portfolio",
   description:
     "Professional portfolio of Afnan Sayed - Java Spring Boot Developer, Full-Stack Engineer, AWS Cloud Architect, and Problem Solver. Showcasing innovative projects and technical expertise.",
   generator: "v0.app",
